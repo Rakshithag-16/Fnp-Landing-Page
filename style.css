@@ -1,0 +1,210 @@
+/* ✅ GENERAL */
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.section {
+  padding: 50px 0;
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+/* ✅ NAVBAR */
+.navbar {
+  background: #0b8c4c;
+  padding: 20px;
+  color: white;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.nav-links li a {
+  color: white;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #ffe88c;
+}
+
+.menu-btn {
+  font-size: 32px;
+  color: white;
+}
+
+.mobile-menu {
+  background: #0b8c4c;
+  padding: 15px;
+}
+
+.mobile-menu li {
+  padding: 12px 0;
+}
+
+.mobile-menu li a {
+  color: white;
+  font-size: 18px;
+}
+
+/* ✅ SHIPPING BANNER */
+.shipping-banner {
+  background: #065f46;
+  padding: 12px;
+  color: white;
+  font-size: 18px;
+}
+
+.highlight {
+  color: #ffeb3b;
+  font-weight: 800;
+}
+
+/* ✅ CATEGORY CARDS */
+.category-card img {
+  width: 100%;
+  height: 190px;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.category-card p {
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* ✅ OFFER SECTION */
+.offer-section {
+  background: #0b8c4c;
+  color: white;
+  padding: 50px 20px;
+}
+
+.offer-section h2 {
+  font-size: 35px;
+  font-weight: 700;
+}
+
+.offer-section p {
+  font-size: 20px;
+  margin: 8px 0;
+}
+
+.offer-code {
+  color: #ffe600;
+  font-weight: 800;
+}
+
+.offer-btn {
+  margin-top: 12px;
+  padding: 12px 25px;
+  background: white;
+  color: #0b8c4c;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.offer-btn:hover {
+  background: #f3f3f3;
+}
+
+/* ✅ PRODUCT CARDS */
+.product-card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  height: 170px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.product-card h3 {
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.price {
+  color: #0b8c4c;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* ✅ WHY CHOOSE US SECTION */
+.why-choose {
+  background: #f0fdf4;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.why-choose h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #0b8c4c;
+}
+
+.choose-container {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+}
+
+.choose-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.choose-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.choose-card img {
+  width: 65px;
+  margin-bottom: 15px;
+}
+
+.choose-card h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  font-weight: 700;
+  color: #0b8c4c;
+}
+
+.choose-card p {
+  font-size: 15px;
+  color: #555;
+}
+
+/* ✅ FOOTER */
+.footer {
+  text-align: center;
+  padding: 15px;
+  background: #e5e7eb;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 20px;
+}

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FNP Style Landing Page</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-white text-gray-800">
+
+  <!-- ✅ NAVBAR -->
+  <nav class="navbar flex justify-between items-center">
+    <h1 class="logo">FNP Gifts</h1>
+
+    <ul class="hidden md:flex gap-8 text-lg nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Bouquets</a></li>
+      <li><a href="#">Frames</a></li>
+      <li><a href="#">Cakes</a></li>
+      <li><a href="#">Personalized Gifts</a></li>
+    </ul>
+
+    <button onclick="toggleMenu()" class="menu-btn md:hidden">☰</button>
+  </nav>
+
+  <!-- ✅ MOBILE MENU -->
+  <ul id="mobileMenu" class="mobile-menu hidden flex-col md:hidden">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Bouquets</a></li>
+    <li><a href="#">Frames</a></li>
+    <li><a href="#">Cakes</a></li>
+    <li><a href="#">Personalized Gifts</a></li>
+  </ul>
+
+  <!-- ✅ FREE SHIPPING BANNER -->
+  <div class="shipping-banner text-center">
+    <span class="highlight">FREE SHIPPING</span> ON ALL ORDERS
+  </div>
+
+  <!-- ✅ EXPLORE CATEGORIES -->
+  <section class="section">
+    <h2 class="section-title">Explore Categories</h2>
+
+    <div class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-4 gap-6 px-6">
+      <div class="category-card">
+        <img src="./IMG-20251106-WA0032.jpg" />
+        <p>Bouquets</p>
+      </div>
+
+      <div class="category-card">
+        <img src="./IMG-20251106-WA0013.jpg" />
+        <p>Frames</p>
+      </div>
+
+      <div class="category-card">
+        <img src="./IMG-20251106-WA0031.jpg" />
+        <p>Cakes</p>
+      </div>
+
+      <div class="category-card">
+        <img src="./IMG-20251106-WA0030.jpg" />
+        <p>Personalized Gifts</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✅ OFFER SECTION -->
+  <section class="offer-section text-center">
+    <h2>✨ Special Offers Today ✨</h2>
+    <p>Get <b>20% OFF</b> on your first order</p>
+    <p>Use Code: <span class="offer-code">WELCOME20</span></p>
+
+    <button class="offer-btn">Grab Offer</button>
+  </section>
+
+  <!-- ✅ BEST SELLERS -->
+  <section class="section bg-gray">
+    <h2 class="section-title">Best Sellers</h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 px-6">
+      <div class="product-card">
+        <img src="./WhatsApp Image 2025-11-06 at 15.54.00_ab6d6ea9.jpg">
+        <h3>Photo Strips</h3>
+        <p class="price">₹150</p>
+      </div>
+
+      <div class="product-card">
+        <img src="./WhatsApp Image 2025-11-06 at 15.54.01_255b96ab.jpg">
+        <h3>Wallet Card</h3>
+        <p class="price">₹199</p>
+      </div>
+
+      <div class="product-card">
+        <img src="./WhatsApp Image 2025-11-06 at 15.58.30_ddc3868d.jpg">
+        <h3>Red Roses Bouquet</h3>
+        <p class="price">₹699</p>
+      </div>
+
+      <div class="product-card">
+        <img src="./WhatsApp Image 2025-11-06 at 15.54.01_3e853239.jpg">
+        <h3>Explosion Box</h3>
+        <p class="price">₹799</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✅ WHY CHOOSE US -->
+  <section class="why-choose">
+    <h2>Why Choose Us?</h2>
+
+    <div class="choose-container">
+
+      <div class="choose-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/535/535239.png">
+        <h3>Fast Delivery</h3>
+        <p>Fast and reliable delivery across India.</p>
+      </div>
+
+      <div class="choose-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/7656/7656401.png">
+        <h3>Fresh Quality</h3>
+        <p>100% fresh flowers and premium gifts.</p>
+      </div>
+
+      <div class="choose-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/684/684831.png">
+        <h3>Secure Payments</h3>
+        <p>Safe & encrypted online transactions.</p>
+      </div>
+
+      <div class="choose-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/854/854866.png">
+        <h3>Pan-India Delivery</h3>
+        <p>Delivering to 4000+ cities nationwide.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ✅ FOOTER -->
+  <footer class="footer">
+    © 2025 FNP Landing Page | Designed
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
